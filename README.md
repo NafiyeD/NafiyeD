@@ -5,7 +5,6 @@
 
 - 🌱 I’m currently learning **Character Modeling**
 
-- 📫 How to reach me **nafiyedamaksiz@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
